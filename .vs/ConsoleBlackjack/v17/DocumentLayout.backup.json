@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jmfrhta\\source\\repos\\ConsoleBlackjack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89EE496F-521F-4E28-AA0F-9340DF00AF54}|ConsoleBlackjack\\ConsoleBlackjack.csproj|c:\\users\\jmfrhta\\source\\repos\\consoleblackjack\\consoleblackjack\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89EE496F-521F-4E28-AA0F-9340DF00AF54}|ConsoleBlackjack\\ConsoleBlackjack.csproj|solutionrelative:consoleblackjack\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jmfrhta\\source\\repos\\ConsoleBlackjack\\ConsoleBlackjack\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleBlackjack\\Program.cs",
+              "ToolTip": "C:\\Users\\jmfrhta\\source\\repos\\ConsoleBlackjack\\ConsoleBlackjack\\Program.cs",
+              "RelativeToolTip": "ConsoleBlackjack\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T13:54:16.576Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
