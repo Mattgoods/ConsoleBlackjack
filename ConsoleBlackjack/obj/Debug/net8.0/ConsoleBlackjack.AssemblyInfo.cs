@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConsoleBlackjack")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+22e56a939b33a9a36b064c261a776646978b02a8")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConsoleBlackjack")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConsoleBlackjack")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

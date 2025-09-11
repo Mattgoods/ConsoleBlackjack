@@ -1,0 +1,15 @@
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\bin\Debug\net8.0\ConsoleBlackjack.exe
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\bin\Debug\net8.0\ConsoleBlackjack.deps.json
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\bin\Debug\net8.0\ConsoleBlackjack.runtimeconfig.json
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\bin\Debug\net8.0\ConsoleBlackjack.dll
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\bin\Debug\net8.0\ConsoleBlackjack.pdb
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\obj\Debug\net8.0\ConsoleBlackjack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\obj\Debug\net8.0\ConsoleBlackjack.AssemblyInfoInputs.cache
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\obj\Debug\net8.0\ConsoleBlackjack.AssemblyInfo.cs
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\obj\Debug\net8.0\ConsoleBlackjack.csproj.CoreCompileInputs.cache
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\obj\Debug\net8.0\ConsoleBlackjack.sourcelink.json
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\obj\Debug\net8.0\ConsoleBlackjack.dll
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\obj\Debug\net8.0\refint\ConsoleBlackjack.dll
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\obj\Debug\net8.0\ConsoleBlackjack.pdb
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\obj\Debug\net8.0\ConsoleBlackjack.genruntimeconfig.cache
+C:\Users\jmfrhta\source\repos\ConsoleBlackjack\ConsoleBlackjack\obj\Debug\net8.0\ref\ConsoleBlackjack.dll
