@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\jmfrhta\\source\\repos\\ConsoleBlackjack\\ConsoleBlackjack\\ConsoleBlackjack.csproj": {}
+    "C:\\Users\\jmfrrud\\Source\\Repos\\ConsoleBlackjack\\ConsoleBlackjack\\ConsoleBlackjack.csproj": {}
   },
   "projects": {
-    "C:\\Users\\jmfrhta\\source\\repos\\ConsoleBlackjack\\ConsoleBlackjack\\ConsoleBlackjack.csproj": {
+    "C:\\Users\\jmfrrud\\Source\\Repos\\ConsoleBlackjack\\ConsoleBlackjack\\ConsoleBlackjack.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\jmfrhta\\source\\repos\\ConsoleBlackjack\\ConsoleBlackjack\\ConsoleBlackjack.csproj",
+        "projectUniqueName": "C:\\Users\\jmfrrud\\Source\\Repos\\ConsoleBlackjack\\ConsoleBlackjack\\ConsoleBlackjack.csproj",
         "projectName": "ConsoleBlackjack",
-        "projectPath": "C:\\Users\\jmfrhta\\source\\repos\\ConsoleBlackjack\\ConsoleBlackjack\\ConsoleBlackjack.csproj",
-        "packagesPath": "C:\\Users\\jmfrhta\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\jmfrhta\\source\\repos\\ConsoleBlackjack\\ConsoleBlackjack\\obj\\",
+        "projectPath": "C:\\Users\\jmfrrud\\Source\\Repos\\ConsoleBlackjack\\ConsoleBlackjack\\ConsoleBlackjack.csproj",
+        "packagesPath": "C:\\Users\\jmfrrud\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\jmfrrud\\Source\\Repos\\ConsoleBlackjack\\ConsoleBlackjack\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\jmfrhta\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\jmfrrud\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
